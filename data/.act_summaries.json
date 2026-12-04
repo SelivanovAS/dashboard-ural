@@ -5639,5 +5639,69 @@
       "status": "ready"
     },
     "generated_at": "2026-12-03T03:45:57+00:00"
+  },
+  "2947a545cbd21e51": {
+    "summary": "Судебная коллегия установила, что земельный участок ответчика имеет вид разрешенного использования «под базу отдыха», а на нем не выявлено жилых помещений, поэтому тариф для населения неприменим независимо от факта ведения предпринимательской деятельности. Договор энергоснабжения предусматривает расчет по нерегулируемым ценам, и поскольку объем потребления сторонами не оспаривался, суд взыскал задолженность по расчету истца.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 57968,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "appeal",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "5f533f8672b70234e5ecbdaf05a72d4fe416d1e7008ffe634cb1b135ec5eea46",
+      "raw_chars": 29501,
+      "prepared_chars": 29501,
+      "source_url": "https://oblsud--svd.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=22930103&case_uid=badedc7f-f890-4062-9736-52791b716945&delo_id=5&new=5",
+      "court_domain": "",
+      "received_at": "2026-12-01T07:13:07+00:00",
+      "case_number": "33-15970/2026",
+      "stage": "appeal",
+      "judicial_uid": "",
+      "identity_check": "matched_header",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-04T03:46:37+00:00"
+  },
+  "86133b73b1677345": {
+    "summary": "Кассационный суд подтвердил выводы нижестоящих инстанций о том, что первоначальной и прямой причиной смерти застрахованного стало заболевание, возникшее до заключения договора страхования, поэтому страховой случай не наступил. Доводы истца о необходимости назначения дополнительной экспертизе и о новом заболевании отклонены как субъективное толкование медицинских документов и переоценка доказательств, не входящая в полномочия кассационной инстанции.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 22195,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "cassation",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "e46c7259854aa4dc156105d44290a5db8ca480ece030892956cfe7700416f109",
+      "raw_chars": 9393,
+      "prepared_chars": 9393,
+      "source_url": "https://7kas.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=16474166&case_uid=cef7edac-53b4-4183-a8a5-1d12646fb3be&delo_id=2800001&new=2800001",
+      "court_domain": "7kas.sudrf.ru",
+      "received_at": "2026-12-01T07:14:08+00:00",
+      "case_number": "8Г-16386/2026",
+      "stage": "cassation",
+      "judicial_uid": "66RS0004-01-2024-012813-84",
+      "identity_check": "matched_uid",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-04T03:46:53+00:00"
   }
 }
