@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-09T08:39:51+05:00",
+ "updated_at": "2026-12-09T12:01:45+05:00",
  "sources": {
   "appeal:oblsud--ynao.sudrf.ru": {
    "counts": [
@@ -364,10 +364,10 @@
   }
  },
  "last_run": {
-  "at": "2026-12-09T08:39:51",
+  "at": "2026-12-09T12:01:45",
   "alerts": [],
-  "requests_ok": 0,
-  "requests_failed": 0,
+  "requests_ok": 5,
+  "requests_failed": 1,
   "requests_retried": 0,
   "cards_breaker_skipped": 0,
   "cards_breaker_unrequested": 0,
@@ -377,7 +377,7 @@
   "cards_planned": 8,
   "cards_read_today": 352,
   "cards_planned_today": 358,
-  "daily_attempts": 5,
+  "daily_attempts": 6,
   "instances": {
    "first_instance": {
     "read": 0,
@@ -398,9 +398,37 @@
     "planned_today": 32
    }
   },
-  "latency": {},
-  "failure_latency": {},
-  "fail_kinds": {},
+  "latency": {
+   "n": 5,
+   "p50": 4.0,
+   "p90": 12.6,
+   "max": 12.6
+  },
+  "failure_latency": {
+   "connect_timeout": {
+    "n": 1,
+    "p50": 10.0,
+    "p90": 10.0,
+    "max": 10.0
+   },
+   "degraded_card": {
+    "n": 2,
+    "p50": 0.1,
+    "p90": 3.4,
+    "max": 3.4
+   },
+   "identity_mismatch": {
+    "n": 3,
+    "p50": 11.8,
+    "p90": 12.6,
+    "max": 12.6
+   }
+  },
+  "fail_kinds": {
+   "connect_timeout": 1,
+   "identity_mismatch": 3,
+   "degraded_card": 2
+  },
   "breaker": {
    "mode": "time",
    "opened_hosts": 0,
@@ -420,7 +448,7 @@
   "courts_outage": 0,
   "cards_unreachable": 0,
   "cards_unread_other": 8,
-  "run_deadline_seconds": 3300.0,
+  "run_deadline_seconds": 1500.0,
   "run_deadline_reached": false
  },
  "act_publication_watch": {
