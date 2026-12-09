@@ -6087,5 +6087,69 @@
       "status": "ready"
     },
     "generated_at": "2026-12-08T03:47:21+00:00"
+  },
+  "e32c4299e8323b51": {
+    "summary": "Кассационный суд подтвердил применение п. 2 ст. 1151 ГК РФ: доля в квартире на территории муниципального округа перешла к ответчику как выморочное недвижимое имущество. Доводы об отсутствии доказательств принятия наследства и неверной стоимости имущества отклонены, так как суды установили отсутствие иных наследников и зарегистрированных лиц, а ошибка в оценке не повлияла на правильность взыскания в пределах наследственной массы.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 31278,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "cassation",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "589d2ddfde6531e9ede576ae0bbb17f4b596e4698c96417304dfb704df1bcbad",
+      "raw_chars": 14286,
+      "prepared_chars": 14286,
+      "source_url": "https://7kas.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=16651983&case_uid=894f4bb9-4ad1-4e89-af08-0e42ea674613&delo_id=2800001&new=2800001",
+      "court_domain": "7kas.sudrf.ru",
+      "received_at": "2026-12-09T02:44:56+00:00",
+      "case_number": "8Г-17916/2026",
+      "stage": "cassation",
+      "judicial_uid": "66RS0053-01-2026-000440-09",
+      "identity_check": "matched_uid",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-09T03:45:39+00:00"
+  },
+  "181ae88c59f7b528": {
+    "summary": "Суд признал законным взыскание с истца суммы, перечисленной страховщиком на его имя во исполнение отмененного решения, так как истец был фактическим получателем средств и распорядился ими для погашения личного кредита. Доводы о том, что возврат должен производиться за счет банка, отвергнуты как неверное толкование ст. 443 ГПК РФ, поскольку банк не был взыскателем по отмененному акту и получил платеж как исполнение кредитного обязательства заемщика.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 18613,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "cassation",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "d76dcc700c9dcd9b1b597b8b7ed16c749efbcf32f1365888a33982a61d40046b",
+      "raw_chars": 7442,
+      "prepared_chars": 7442,
+      "source_url": "https://7kas.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=17988011&case_uid=dc2e30ea-5aca-41df-a608-6bdab7b98255&delo_id=2800001&new=2800001",
+      "court_domain": "7kas.sudrf.ru",
+      "received_at": "2026-12-09T02:45:56+00:00",
+      "case_number": "8Г-18240/2026",
+      "stage": "cassation",
+      "judicial_uid": "89RS0001-01-2024-004547-22",
+      "identity_check": "matched_uid",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-09T03:46:11+00:00"
   }
 }
