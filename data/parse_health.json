@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-11T08:40:09+05:00",
+ "updated_at": "2026-12-11T12:02:02+05:00",
  "sources": {
   "appeal:oblsud--ynao.sudrf.ru": {
    "counts": [
@@ -364,25 +364,25 @@
   }
  },
  "last_run": {
-  "at": "2026-12-11T08:40:09",
+  "at": "2026-12-11T12:02:02",
   "alerts": [],
-  "requests_ok": 0,
+  "requests_ok": 8,
   "requests_failed": 0,
   "requests_retried": 0,
   "cards_breaker_skipped": 0,
   "cards_breaker_unrequested": 0,
   "cards_breaker_recovered": 0,
   "cards_blocked": 0,
-  "cards_read": 0,
+  "cards_read": 4,
   "cards_planned": 10,
-  "cards_read_today": 450,
+  "cards_read_today": 453,
   "cards_planned_today": 462,
-  "daily_attempts": 4,
+  "daily_attempts": 5,
   "instances": {
    "first_instance": {
-    "read": 0,
+    "read": 3,
     "planned": 7,
-    "read_today": 386,
+    "read_today": 389,
     "planned_today": 397
    },
    "appeal": {
@@ -392,15 +392,36 @@
     "planned_today": 30
    },
    "cassation": {
-    "read": 0,
+    "read": 1,
     "planned": 2,
     "read_today": 34,
     "planned_today": 35
    }
   },
-  "latency": {},
-  "failure_latency": {},
-  "fail_kinds": {},
+  "latency": {
+   "n": 8,
+   "p50": 5.5,
+   "p90": 10.7,
+   "max": 10.7
+  },
+  "failure_latency": {
+   "degraded_card": {
+    "n": 2,
+    "p50": 3.7,
+    "p90": 10.7,
+    "max": 10.7
+   },
+   "identity_mismatch": {
+    "n": 2,
+    "p50": 5.9,
+    "p90": 9.2,
+    "max": 9.2
+   }
+  },
+  "fail_kinds": {
+   "identity_mismatch": 2,
+   "degraded_card": 2
+  },
   "breaker": {
    "mode": "time",
    "opened_hosts": 0,
@@ -419,9 +440,9 @@
   "courts_with_unrequested": 0,
   "courts_outage": 0,
   "cards_unreachable": 0,
-  "cards_unread_other": 10,
-  "run_deadline_seconds": 3300.0,
-  "run_deadline_reached": true
+  "cards_unread_other": 6,
+  "run_deadline_seconds": 1500.0,
+  "run_deadline_reached": false
  },
  "act_publication_watch": {
   "date": "2026-12-11",
@@ -997,8 +1018,8 @@
   "waiting": 412,
   "due": 6,
   "planned": 3,
-  "read": 0,
-  "unread": 3,
+  "read": 3,
+  "unread": 0,
   "published": 0,
   "backfilled": 0,
   "unplanned": 30,
@@ -3992,7 +4013,7 @@
     "key": "chkalovsky--svd.sudrf.ru|1540005|1|2-5624/2026|2026-11-25",
     "number": "2-5624/2026",
     "next_check_at": "2026-12-11",
-    "reason": "retry_cooldown"
+    "reason": "checked"
    },
    {
     "key": "ordzhonikidzevsky--svd.sudrf.ru|1540005|1|2-3339/2026|2026-11-25",
@@ -4088,7 +4109,7 @@
     "key": "chkalovsky--svd.sudrf.ru|1540005|1|2-3625/2026|2026-12-01",
     "number": "2-3625/2026",
     "next_check_at": "2026-12-11",
-    "reason": "retry_cooldown"
+    "reason": "checked"
    },
    {
     "key": "kushvinsky--svd.sudrf.ru|1540005|1|2-337/2026|2026-05-14",
@@ -4160,7 +4181,7 @@
     "key": "chkalovsky--svd.sudrf.ru|1540005|1|2-6723/2026|2026-12-02",
     "number": "2-6723/2026",
     "next_check_at": "2026-12-11",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "alapaevsky--svd.sudrf.ru|1540005|1|2-1086/2026|2026-12-03",
@@ -9283,10 +9304,10 @@
  "parsing_backlog": {
   "date": "2026-12-11",
   "region": "sverdlovsk_yanao",
-  "cards_unread": 10,
+  "cards_unread": 6,
   "fi_without_card": 60,
   "candidates_pending": 0,
-  "acts_unread": 4,
+  "acts_unread": 1,
   "writs_unread": 0,
   "writs_need_review": 53
  },
@@ -9294,7 +9315,7 @@
   "date": "2026-12-11",
   "region": "sverdlovsk_yanao",
   "planned": 4,
-  "read": 0,
+  "read": 3,
   "items": [
    {
     "key": "cassation|https://7kas.sudrf.ru/modules.php?case_id=17989281&case_uid=3709e5ff-fb94-4c6b-8604-c8f346cc1330&delo_id=2800001&name=sud_delo&name_op=case&new=2800001&srv_num=1",
@@ -9310,7 +9331,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "retry_cooldown"
+    "reason": "checked"
    },
    {
     "key": "first_instance|https://chkalovsky--svd.sudrf.ru/modules.php?case_id=584939933&case_uid=323f5099-284a-44af-8d09-26ceb6aae571&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -9318,7 +9339,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "retry_cooldown"
+    "reason": "checked"
    },
    {
     "key": "first_instance|https://chkalovsky--svd.sudrf.ru/modules.php?case_id=597244846&case_uid=903d81d0-d8b3-4df4-ae04-18418c8eb5a1&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -9326,7 +9347,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "checked"
    }
   ],
   "instances": {
@@ -9340,10 +9361,10 @@
    },
    "first_instance": {
     "planned": 3,
-    "read": 0
+    "read": 3
    }
   },
-  "unread": 4
+  "unread": 1
  },
  "technical_card_day": {
   "date": "2026-12-11",
@@ -9692,7 +9713,7 @@
    },
    "first_instance|https://chkalovsky--svd.sudrf.ru/modules.php?case_id=568393941&case_uid=4fcaa134-c121-4402-a742-1c3e12bd24e2&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "retry_cooldown"
+    "reason": "checked"
    },
    "first_instance|https://chkalovsky--svd.sudrf.ru/modules.php?case_id=571364289&case_uid=0fc5b75e-96b5-4ba1-94ae-b903037861ca&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
@@ -9700,11 +9721,11 @@
    },
    "first_instance|https://chkalovsky--svd.sudrf.ru/modules.php?case_id=584939933&case_uid=323f5099-284a-44af-8d09-26ceb6aae571&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "retry_cooldown"
+    "reason": "checked"
    },
    "first_instance|https://chkalovsky--svd.sudrf.ru/modules.php?case_id=597244846&case_uid=903d81d0-d8b3-4df4-ae04-18418c8eb5a1&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "first_instance|https://dzerzhinsky--svd.sudrf.ru/modules.php?case_id=597672223&case_uid=ac483b94-c911-40c3-acfb-43bad6e1efe4&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
