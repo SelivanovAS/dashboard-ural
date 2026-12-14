@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-14T08:41:21+05:00",
+ "updated_at": "2026-12-14T12:22:04+05:00",
  "sources": {
   "appeal:oblsud--ynao.sudrf.ru": {
    "counts": [
@@ -364,25 +364,25 @@
   }
  },
  "last_run": {
-  "at": "2026-12-14T08:41:21",
+  "at": "2026-12-14T12:22:04",
   "alerts": [],
-  "requests_ok": 0,
-  "requests_failed": 0,
-  "requests_retried": 0,
+  "requests_ok": 33,
+  "requests_failed": 4,
+  "requests_retried": 1,
   "cards_breaker_skipped": 0,
   "cards_breaker_unrequested": 0,
   "cards_breaker_recovered": 0,
   "cards_blocked": 0,
-  "cards_read": 0,
+  "cards_read": 29,
   "cards_planned": 44,
-  "cards_read_today": 344,
+  "cards_read_today": 372,
   "cards_planned_today": 387,
-  "daily_attempts": 4,
+  "daily_attempts": 5,
   "instances": {
    "first_instance": {
-    "read": 0,
+    "read": 27,
     "planned": 40,
-    "read_today": 287,
+    "read_today": 314,
     "planned_today": 328
    },
    "appeal": {
@@ -392,15 +392,57 @@
     "planned_today": 23
    },
    "cassation": {
-    "read": 0,
+    "read": 2,
     "planned": 3,
-    "read_today": 34,
+    "read_today": 35,
     "planned_today": 36
    }
   },
-  "latency": {},
-  "failure_latency": {},
-  "fail_kinds": {},
+  "latency": {
+   "n": 33,
+   "p50": 24.9,
+   "p90": 30.0,
+   "max": 32.9
+  },
+  "failure_latency": {
+   "degraded_card": {
+    "n": 2,
+    "p50": 25.5,
+    "p90": 26.9,
+    "max": 26.9
+   },
+   "http_502": {
+    "n": 1,
+    "p50": 3.2,
+    "p90": 3.2,
+    "max": 3.2
+   },
+   "http_504": {
+    "n": 3,
+    "p50": 30.2,
+    "p90": 31.1,
+    "max": 31.1
+   },
+   "identity_mismatch": {
+    "n": 2,
+    "p50": 25.8,
+    "p90": 27.6,
+    "max": 27.6
+   },
+   "read_timeout": {
+    "n": 1,
+    "p50": 65.1,
+    "p90": 65.1,
+    "max": 65.1
+   }
+  },
+  "fail_kinds": {
+   "http_502": 1,
+   "identity_mismatch": 2,
+   "degraded_card": 2,
+   "http_504": 3,
+   "read_timeout": 1
+  },
   "breaker": {
    "mode": "time",
    "opened_hosts": 0,
@@ -419,9 +461,9 @@
   "courts_with_unrequested": 0,
   "courts_outage": 0,
   "cards_unreachable": 0,
-  "cards_unread_other": 44,
-  "run_deadline_seconds": 3300.0,
-  "run_deadline_reached": true
+  "cards_unread_other": 15,
+  "run_deadline_seconds": 1500.0,
+  "run_deadline_reached": false
  },
  "act_publication_watch": {
   "date": "2026-12-14",
@@ -429,8 +471,8 @@
   "waiting": 23,
   "due": 3,
   "planned": 2,
-  "read": 0,
-  "unread": 2,
+  "read": 1,
+  "unread": 1,
   "published": 0,
   "backfilled": 0,
   "unplanned": 3,
@@ -532,7 +574,7 @@
     "key": "7kas.sudrf.ru|2800001|8Г-17572/2026",
     "number": "8Г-17572/2026",
     "next_check_at": "2026-12-14",
-    "reason": "retry_cooldown"
+    "reason": "checked"
    },
    {
     "key": "7kas.sudrf.ru|2800001|8Г-18409/2026",
@@ -550,7 +592,7 @@
     "key": "7kas.sudrf.ru|2800001|8Г-18399/2026",
     "number": "8Г-18399/2026",
     "next_check_at": "2026-12-04",
-    "reason": "retry_cooldown"
+    "reason": "http_504"
    },
    {
     "key": "7kas.sudrf.ru|2800001|8Г-19832/2026",
@@ -985,8 +1027,8 @@
   "waiting": 406,
   "due": 39,
   "planned": 36,
-  "read": 0,
-  "unread": 36,
+  "read": 27,
+  "unread": 9,
   "published": 0,
   "backfilled": 0,
   "unplanned": 30,
@@ -1856,7 +1898,7 @@
     "key": "artemovsky--svd.sudrf.ru|1540005|1|9-140/2026|2026-09-28",
     "number": "9-140/2026",
     "next_check_at": "2026-12-14",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "artemovsky--svd.sudrf.ru|1540005|1|2-615/2026|2026-09-29",
@@ -2186,7 +2228,7 @@
     "key": "leninskyeka--svd.sudrf.ru|1540005|1|2-5065/2026|2026-09-17",
     "number": "2-5065/2026",
     "next_check_at": "2026-12-14",
-    "reason": "retry_cooldown"
+    "reason": "watch_time_limit"
    },
    {
     "key": "leninskyeka--svd.sudrf.ru|1540005|1|2-4887/2026|2026-09-24",
@@ -2636,7 +2678,7 @@
     "key": "severouralsky--svd.sudrf.ru|1540005|1|2-334/2026|2026-07-29",
     "number": "2-334/2026",
     "next_check_at": "2026-12-14",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "zheleznodorozhny--svd.sudrf.ru|1540005|2|2-2282/2026|2026-07-30",
@@ -2786,7 +2828,7 @@
     "key": "asbestovsky--svd.sudrf.ru|1540005|1|2-1288/2026|2026-10-14",
     "number": "2-1288/2026",
     "next_check_at": "2026-12-14",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "chkalovsky--svd.sudrf.ru|1540005|1|2-6959/2026|2026-10-14",
@@ -3200,7 +3242,7 @@
     "key": "polevskoy--svd.sudrf.ru|1540005|1|2-1236/2026|2026-10-27",
     "number": "2-1236/2026",
     "next_check_at": "2026-12-14",
-    "reason": "run_deadline"
+    "reason": "http_504"
    },
    {
     "key": "chkalovsky--svd.sudrf.ru|1540005|1|2-6459/2026|2026-11-06",
@@ -3608,7 +3650,7 @@
     "key": "purovsky--ynao.sudrf.ru|1540005|1|9-186/2026|2026-10-21",
     "number": "9-186/2026",
     "next_check_at": "2026-12-14",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "revdinsky--svd.sudrf.ru|1540005|1|9-205/2026|2026-10-01",
@@ -3704,13 +3746,13 @@
     "key": "salehardsky--ynao.sudrf.ru|1540005|1|2-2146/2026|2026-11-17",
     "number": "2-2146/2026",
     "next_check_at": "2026-12-14",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "verhnepyshminsky--svd.sudrf.ru|1540005|1|2-2271/2026|2026-11-17",
     "number": "2-2271/2026",
     "next_check_at": "2026-12-14",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "purovsky--ynao.sudrf.ru|1540005|1|9-205/2026|2026-11-11",
@@ -3776,7 +3818,7 @@
     "key": "verhnepyshminsky--svd.sudrf.ru|1540005|1|2-1849/2026|2026-11-19",
     "number": "2-1849/2026",
     "next_check_at": "2026-12-14",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "ordzhonikidzevsky--svd.sudrf.ru|1540005|1|2-2800/2026|2026-11-19",
@@ -3800,7 +3842,7 @@
     "key": "purovsky--ynao.sudrf.ru|1540005|1|2-863/2026|2026-11-20",
     "number": "2-863/2026",
     "next_check_at": "2026-12-14",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "nadymsky--ynao.sudrf.ru|1540005|1|2-1466/2026|2026-11-19",
@@ -3812,7 +3854,7 @@
     "key": "verhisetsky--svd.sudrf.ru|1540005|1|2-5661/2026|2026-11-20",
     "number": "2-5661/2026",
     "next_check_at": "2026-12-14",
-    "reason": "run_deadline"
+    "reason": "http_504"
    },
    {
     "key": "asbestovsky--svd.sudrf.ru|1540005|1|2-785/2026|2026-10-21",
@@ -3824,7 +3866,7 @@
     "key": "asbestovsky--svd.sudrf.ru|1540005|1|2-786/2026|2026-10-22",
     "number": "2-786/2026",
     "next_check_at": "2026-12-14",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "pervouralsky--svd.sudrf.ru|1540005|1|2-489/2026|2026-03-20",
@@ -3848,7 +3890,7 @@
     "key": "talicky--svd.sudrf.ru|1540005|1|2-1069/2026|2026-11-11",
     "number": "2-1069/2026",
     "next_check_at": "2026-12-14",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "leninskyeka--svd.sudrf.ru|1540005|1|2-3539/2026|2026-11-23",
@@ -3902,7 +3944,7 @@
     "key": "serovsky--svd.sudrf.ru|1540005|1|2-1121/2026|2026-11-26",
     "number": "2-1121/2026",
     "next_check_at": "2026-12-14",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "salehardsky--ynao.sudrf.ru|1540005|1|2-635/2026|2026-03-25",
@@ -3914,7 +3956,7 @@
     "key": "alapaevsky--svd.sudrf.ru|1540005|1|2-706/2026|2026-11-24",
     "number": "2-706/2026",
     "next_check_at": "2026-12-14",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "novourengoysky--ynao.sudrf.ru|1540005|1|9-496/2026|2026-11-20",
@@ -3938,13 +3980,13 @@
     "key": "akademicheskiy--svd.sudrf.ru|1540005|1|2-1728/2026|2026-11-26",
     "number": "2-1728/2026",
     "next_check_at": "2026-12-14",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "chkalovsky--svd.sudrf.ru|1540005|1|2-5624/2026|2026-11-25",
     "number": "2-5624/2026",
     "next_check_at": "2026-12-14",
-    "reason": "run_deadline"
+    "reason": "watch_time_limit"
    },
    {
     "key": "ordzhonikidzevsky--svd.sudrf.ru|1540005|1|2-3339/2026|2026-11-25",
@@ -3974,7 +4016,7 @@
     "key": "tavdinsky--svd.sudrf.ru|1540005|1|2-516/2026|2026-11-26",
     "number": "2-516/2026",
     "next_check_at": "2026-12-14",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "novourengoysky--ynao.sudrf.ru|1540005|1|9-514/2026|2026-11-24",
@@ -3986,19 +4028,19 @@
     "key": "purovsky--ynao.sudrf.ru|1540005|1|2-859/2026|2026-11-27",
     "number": "2-859/2026",
     "next_check_at": "2026-12-14",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "salehardsky--ynao.sudrf.ru|1540005|1|2-2143/2026|2026-11-26",
     "number": "2-2143/2026",
     "next_check_at": "2026-12-14",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "salehardsky--ynao.sudrf.ru|1540005|1|2-2064/2026|2026-11-26",
     "number": "2-2064/2026",
     "next_check_at": "2026-12-14",
-    "reason": "run_deadline"
+    "reason": "read_timeout"
    },
    {
     "key": "verhisetsky--svd.sudrf.ru|1540005|1|2-34/2026|2026-04-03",
@@ -4022,25 +4064,25 @@
     "key": "berezovsky--svd.sudrf.ru|1540005|1|2-1587/2026|2026-12-01",
     "number": "2-1587/2026",
     "next_check_at": "2026-12-14",
-    "reason": "run_deadline"
+    "reason": "watch_time_limit"
    },
    {
     "key": "akademicheskiy--svd.sudrf.ru|1540005|1|2-2764/2026|2026-11-30",
     "number": "2-2764/2026",
     "next_check_at": "2026-12-14",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "asbestovsky--svd.sudrf.ru|1540005|1|2-842/2026|2026-11-16",
     "number": "2-842/2026",
     "next_check_at": "2026-12-14",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "chkalovsky--svd.sudrf.ru|1540005|1|2-3625/2026|2026-12-01",
     "number": "2-3625/2026",
     "next_check_at": "2026-12-14",
-    "reason": "run_deadline"
+    "reason": "watch_time_limit"
    },
    {
     "key": "kushvinsky--svd.sudrf.ru|1540005|1|2-337/2026|2026-05-14",
@@ -4058,7 +4100,7 @@
     "key": "salehardsky--ynao.sudrf.ru|1540005|1|2-1899/2026|2026-12-02",
     "number": "2-1899/2026",
     "next_check_at": "2026-12-14",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "gubkinskiy--ynao.sudrf.ru|1540005|1|2-109/2026|2026-04-21",
@@ -4082,13 +4124,13 @@
     "key": "sysertsky--svd.sudrf.ru|1540005|1|2-1989/2026|2026-12-02",
     "number": "2-1989/2026",
     "next_check_at": "2026-12-14",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "artemovsky--svd.sudrf.ru|1540005|1|2-554/2026|2026-12-02",
     "number": "2-554/2026",
     "next_check_at": "2026-12-14",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "krasnogorsky--svd.sudrf.ru|1540005|1|2-1190/2026|2026-12-01",
@@ -4112,7 +4154,7 @@
     "key": "chkalovsky--svd.sudrf.ru|1540005|1|2-6723/2026|2026-12-02",
     "number": "2-6723/2026",
     "next_check_at": "2026-12-14",
-    "reason": "run_deadline"
+    "reason": "watch_time_limit"
    },
    {
     "key": "alapaevsky--svd.sudrf.ru|1540005|1|2-1086/2026|2026-12-03",
@@ -4142,13 +4184,13 @@
     "key": "beloyarsky--svd.sudrf.ru|1540005|1|2-1368/2026|2026-12-01",
     "number": "2-1368/2026",
     "next_check_at": "2026-12-14",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "alapaevsky--svd.sudrf.ru|1540005|1|2-738/2026|2026-11-20",
     "number": "2-738/2026",
     "next_check_at": "2026-12-14",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "oktiabrsky--svd.sudrf.ru|1540005|1|2-3794/2026|2026-11-16",
@@ -4178,7 +4220,7 @@
     "key": "salehardsky--ynao.sudrf.ru|1540005|1|2-2035/2026|2026-12-08",
     "number": "2-2035/2026",
     "next_check_at": "2026-12-14",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "ordzhonikidzevsky--svd.sudrf.ru|1540005|1|2-4074/2026|2026-12-04",
@@ -4208,7 +4250,7 @@
     "key": "beloyarsky--svd.sudrf.ru|1540005|1|2-1741/2026|2026-12-09",
     "number": "2-1741/2026",
     "next_check_at": "2026-12-14",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "sinarsky--svd.sudrf.ru|1540005|1|2-1476/2026|2026-12-10",
@@ -4232,13 +4274,13 @@
     "key": "berezovsky--svd.sudrf.ru|1540005|1|2-1617/2026|2026-12-10",
     "number": "2-1617/2026",
     "next_check_at": "2026-12-14",
-    "reason": "run_deadline"
+    "reason": "watch_time_limit"
    },
    {
     "key": "berezovsky--svd.sudrf.ru|1540005|1|2-1512/2026|2026-12-10",
     "number": "2-1512/2026",
     "next_check_at": "2026-12-14",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "kamensky--svd.sudrf.ru|1540005|1|2-373/2026|2026-11-11",
@@ -4250,7 +4292,7 @@
     "key": "revdinsky--svd.sudrf.ru|1540005|1|2-865/2026|2026-12-02",
     "number": "2-865/2026",
     "next_check_at": "2026-12-14",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "dzerzhinsky--svd.sudrf.ru|1540005|1|2-1575/2026|2026-12-09",
@@ -9080,10 +9122,10 @@
  "parsing_backlog": {
   "date": "2026-12-14",
   "region": "sverdlovsk_yanao",
-  "cards_unread": 44,
+  "cards_unread": 15,
   "fi_without_card": 61,
   "candidates_pending": 0,
-  "acts_unread": 38,
+  "acts_unread": 10,
   "writs_unread": 0,
   "writs_need_review": 54
  },
@@ -9091,7 +9133,7 @@
   "date": "2026-12-14",
   "region": "sverdlovsk_yanao",
   "planned": 38,
-  "read": 0,
+  "read": 28,
   "items": [
    {
     "key": "cassation|https://7kas.sudrf.ru/modules.php?case_id=16612002&case_uid=3fcd9637-773b-4abc-b962-1c66eba32ffe&delo_id=2800001&name=sud_delo&name_op=case&new=2800001&srv_num=1",
@@ -9099,7 +9141,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "retry_cooldown"
+    "reason": "checked"
    },
    {
     "key": "first_instance|https://polevskoy--svd.sudrf.ru/modules.php?case_id=597566528&case_uid=b4f6e66e-6555-4080-8c0a-d0dc372423a9&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -9107,7 +9149,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "http_504"
    },
    {
     "key": "cassation|https://7kas.sudrf.ru/modules.php?case_id=17989281&case_uid=3709e5ff-fb94-4c6b-8604-c8f346cc1330&delo_id=2800001&name=sud_delo&name_op=case&new=2800001&srv_num=1",
@@ -9115,7 +9157,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "retry_cooldown"
+    "reason": "http_504"
    },
    {
     "key": "first_instance|https://purovsky--ynao.sudrf.ru/modules.php?case_id=137395192&case_uid=3cae459f-8d95-4609-a421-c83a4cd037eb&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -9123,7 +9165,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "first_instance|https://purovsky--ynao.sudrf.ru/modules.php?case_id=137651438&case_uid=47ff1be2-da58-4254-a023-15325b2469f9&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -9131,7 +9173,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "first_instance|https://purovsky--ynao.sudrf.ru/modules.php?case_id=137704916&case_uid=2604df00-ac95-4195-8c36-67f6e5d738d1&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -9139,7 +9181,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "first_instance|https://revdinsky--svd.sudrf.ru/modules.php?case_id=570961506&case_uid=f694953b-c1c9-47d2-9821-8f5860a50c02&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -9147,7 +9189,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "first_instance|https://salehardsky--ynao.sudrf.ru/modules.php?case_id=133852353&case_uid=7589d9c4-caae-4943-9b78-23d1bd3b2def&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -9155,7 +9197,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "first_instance|https://salehardsky--ynao.sudrf.ru/modules.php?case_id=134831206&case_uid=c500c6cf-89cf-48c4-8313-72cbddf15ac7&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -9163,7 +9205,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "first_instance|https://salehardsky--ynao.sudrf.ru/modules.php?case_id=135069557&case_uid=e219d79b-24e2-4ae0-aec4-7c7e56cd7e56&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -9171,7 +9213,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "read_timeout"
    },
    {
     "key": "first_instance|https://salehardsky--ynao.sudrf.ru/modules.php?case_id=135107899&case_uid=2f925833-e385-4744-bd78-25c77baf5376&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -9179,7 +9221,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "first_instance|https://salehardsky--ynao.sudrf.ru/modules.php?case_id=137556829&case_uid=2e70b6eb-be3e-4e82-bb58-855547f91dd3&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -9187,7 +9229,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "first_instance|https://serovsky--svd.sudrf.ru/modules.php?case_id=582424237&case_uid=f4b1c959-e82a-45ba-a065-217e38d67df9&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -9195,7 +9237,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "first_instance|https://severouralsky--svd.sudrf.ru/modules.php?case_id=570734196&case_uid=2db95c76-1c05-400e-b5c6-4947ad0ebcce&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -9203,7 +9245,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "first_instance|https://sysertsky--svd.sudrf.ru/modules.php?case_id=598114928&case_uid=fa40cd11-c409-4746-b2b2-01c393caec7d&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -9211,7 +9253,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "first_instance|https://talicky--svd.sudrf.ru/modules.php?case_id=596576144&case_uid=346a2224-fab9-49a7-81fe-ca30dcedeb72&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -9219,7 +9261,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "first_instance|https://tavdinsky--svd.sudrf.ru/modules.php?case_id=577347758&case_uid=f0bf5ee6-3cd7-4f92-9f4f-7a46b4fef10d&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -9227,7 +9269,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "first_instance|https://verhisetsky--svd.sudrf.ru/modules.php?case_id=595943163&case_uid=6b0d3077-0b23-4db7-861b-8248d95c39cd&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -9235,7 +9277,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "http_504"
    },
    {
     "key": "first_instance|https://verhnepyshminsky--svd.sudrf.ru/modules.php?case_id=589432797&case_uid=4e14d01c-29c6-495b-b7b4-e84e7fa7282d&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -9243,7 +9285,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "first_instance|https://verhnepyshminsky--svd.sudrf.ru/modules.php?case_id=599279490&case_uid=4ce600b7-7528-4fb0-b5e6-5593add09d46&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -9251,7 +9293,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "first_instance|https://akademicheskiy--svd.sudrf.ru/modules.php?case_id=575366828&case_uid=e5944b8d-ef8f-4ab2-9f60-7859c5c7fdb9&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -9259,7 +9301,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "first_instance|https://akademicheskiy--svd.sudrf.ru/modules.php?case_id=596217657&case_uid=77103156-5d8f-4710-ac0f-3973042dd24a&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -9267,7 +9309,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "first_instance|https://alapaevsky--svd.sudrf.ru/modules.php?case_id=573374147&case_uid=09965ee3-ab8a-4aa5-96be-ed5ee6e88aac&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -9275,7 +9317,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "first_instance|https://alapaevsky--svd.sudrf.ru/modules.php?case_id=574827082&case_uid=eb2d8554-f11b-4f9d-bfcb-e59f71302a16&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -9283,7 +9325,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "first_instance|https://artemovsky--svd.sudrf.ru/modules.php?case_id=570675096&case_uid=803f891f-6268-41ce-8459-569acb6a189f&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -9291,7 +9333,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "first_instance|https://artemovsky--svd.sudrf.ru/modules.php?case_id=594163324&case_uid=8b86b0eb-c9cc-46b8-b656-4d0e40b41dcd&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -9299,7 +9341,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "first_instance|https://asbestovsky--svd.sudrf.ru/modules.php?case_id=573639440&case_uid=f96ea51f-36fe-4802-a54d-bb8462aec522&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -9307,7 +9349,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "first_instance|https://asbestovsky--svd.sudrf.ru/modules.php?case_id=575457223&case_uid=a8e417bf-866a-4ace-bf07-76e19c3182a2&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -9315,7 +9357,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "first_instance|https://asbestovsky--svd.sudrf.ru/modules.php?case_id=600004641&case_uid=1205ae3d-e68a-47d5-9564-ace54673f802&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -9323,7 +9365,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "first_instance|https://beloyarsky--svd.sudrf.ru/modules.php?case_id=577274980&case_uid=da5b841b-c44b-46c0-8326-1a0774ee1150&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -9331,7 +9373,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "first_instance|https://beloyarsky--svd.sudrf.ru/modules.php?case_id=596160728&case_uid=99d1b690-51dc-44b3-b5d3-c66b24a98cf7&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -9339,7 +9381,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "first_instance|https://berezovsky--svd.sudrf.ru/modules.php?case_id=594725632&case_uid=3483bae3-38aa-4439-9df2-15068f85e50c&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -9347,7 +9389,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "first_instance|https://berezovsky--svd.sudrf.ru/modules.php?case_id=598839847&case_uid=5495718f-90e7-481e-aed6-7b73195da8b6&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -9355,7 +9397,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "watch_time_limit"
    },
    {
     "key": "first_instance|https://berezovsky--svd.sudrf.ru/modules.php?case_id=600610592&case_uid=a063e438-4894-48b6-95da-c80bf1ead4b1&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -9363,7 +9405,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "watch_time_limit"
    },
    {
     "key": "first_instance|https://chkalovsky--svd.sudrf.ru/modules.php?case_id=568393941&case_uid=4fcaa134-c121-4402-a742-1c3e12bd24e2&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -9371,7 +9413,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "watch_time_limit"
    },
    {
     "key": "first_instance|https://chkalovsky--svd.sudrf.ru/modules.php?case_id=584939933&case_uid=323f5099-284a-44af-8d09-26ceb6aae571&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -9379,7 +9421,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "watch_time_limit"
    },
    {
     "key": "first_instance|https://chkalovsky--svd.sudrf.ru/modules.php?case_id=597244846&case_uid=903d81d0-d8b3-4df4-ae04-18418c8eb5a1&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -9387,7 +9429,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "watch_time_limit"
    },
    {
     "key": "first_instance|https://leninskyeka--svd.sudrf.ru/modules.php?case_id=593609374&case_uid=cf47b487-8e15-4497-b7b8-259904b1803f&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -9395,13 +9437,13 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "retry_cooldown"
+    "reason": "watch_time_limit"
    }
   ],
   "instances": {
    "cassation": {
     "planned": 2,
-    "read": 0
+    "read": 1
    },
    "appeal": {
     "planned": 0,
@@ -9409,10 +9451,10 @@
    },
    "first_instance": {
     "planned": 36,
-    "read": 0
+    "read": 27
    }
   },
-  "unread": 38
+  "unread": 10
  },
  "technical_card_day": {
   "date": "2026-12-14",
@@ -9553,7 +9595,7 @@
    },
    "first_instance|https://leninskyeka--svd.sudrf.ru/modules.php?case_id=593609374&case_uid=cf47b487-8e15-4497-b7b8-259904b1803f&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "retry_cooldown"
+    "reason": "watch_time_limit"
    },
    "cassation|https://7kas.sudrf.ru/modules.php?case_id=15873697&case_uid=aedc8de0-9531-4975-b07f-12215a40be18&delo_id=2800001&name=sud_delo&name_op=case&new=2800001&srv_num=1": {
     "stage": "cassation",
@@ -9581,7 +9623,7 @@
    },
    "cassation|https://7kas.sudrf.ru/modules.php?case_id=16612002&case_uid=3fcd9637-773b-4abc-b962-1c66eba32ffe&delo_id=2800001&name=sud_delo&name_op=case&new=2800001&srv_num=1": {
     "stage": "cassation",
-    "reason": "retry_cooldown"
+    "reason": "checked"
    },
    "first_instance|https://nadymsky--ynao.sudrf.ru/modules.php?case_id=137362572&case_uid=96c66d15-438d-43af-905d-1abfc000af6b&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
@@ -9613,7 +9655,7 @@
    },
    "cassation|https://7kas.sudrf.ru/modules.php?case_id=17989281&case_uid=3709e5ff-fb94-4c6b-8604-c8f346cc1330&delo_id=2800001&name=sud_delo&name_op=case&new=2800001&srv_num=1": {
     "stage": "cassation",
-    "reason": "retry_cooldown"
+    "reason": "http_504"
    },
    "first_instance|https://novourengoysky--ynao.sudrf.ru/modules.php?case_id=137515405&case_uid=bd69ccb8-c17a-4dba-b144-e686aa3f301b&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
@@ -9705,63 +9747,63 @@
    },
    "first_instance|https://polevskoy--svd.sudrf.ru/modules.php?case_id=597566528&case_uid=b4f6e66e-6555-4080-8c0a-d0dc372423a9&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "run_deadline"
+    "reason": "http_504"
    },
    "first_instance|https://purovsky--ynao.sudrf.ru/modules.php?case_id=137395192&case_uid=3cae459f-8d95-4609-a421-c83a4cd037eb&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "first_instance|https://purovsky--ynao.sudrf.ru/modules.php?case_id=137651438&case_uid=47ff1be2-da58-4254-a023-15325b2469f9&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "first_instance|https://purovsky--ynao.sudrf.ru/modules.php?case_id=137704916&case_uid=2604df00-ac95-4195-8c36-67f6e5d738d1&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "first_instance|https://revdinsky--svd.sudrf.ru/modules.php?case_id=570961506&case_uid=f694953b-c1c9-47d2-9821-8f5860a50c02&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "first_instance|https://salehardsky--ynao.sudrf.ru/modules.php?case_id=133852353&case_uid=7589d9c4-caae-4943-9b78-23d1bd3b2def&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "first_instance|https://salehardsky--ynao.sudrf.ru/modules.php?case_id=134831206&case_uid=c500c6cf-89cf-48c4-8313-72cbddf15ac7&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "first_instance|https://salehardsky--ynao.sudrf.ru/modules.php?case_id=135069557&case_uid=e219d79b-24e2-4ae0-aec4-7c7e56cd7e56&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "run_deadline"
+    "reason": "read_timeout"
    },
    "first_instance|https://salehardsky--ynao.sudrf.ru/modules.php?case_id=135107899&case_uid=2f925833-e385-4744-bd78-25c77baf5376&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "first_instance|https://salehardsky--ynao.sudrf.ru/modules.php?case_id=137556829&case_uid=2e70b6eb-be3e-4e82-bb58-855547f91dd3&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "first_instance|https://serovsky--svd.sudrf.ru/modules.php?case_id=582424237&case_uid=f4b1c959-e82a-45ba-a065-217e38d67df9&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "first_instance|https://severouralsky--svd.sudrf.ru/modules.php?case_id=570734196&case_uid=2db95c76-1c05-400e-b5c6-4947ad0ebcce&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "first_instance|https://sysertsky--svd.sudrf.ru/modules.php?case_id=598114928&case_uid=fa40cd11-c409-4746-b2b2-01c393caec7d&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "first_instance|https://talicky--svd.sudrf.ru/modules.php?case_id=596576144&case_uid=346a2224-fab9-49a7-81fe-ca30dcedeb72&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "first_instance|https://tavdinsky--svd.sudrf.ru/modules.php?case_id=577347758&case_uid=f0bf5ee6-3cd7-4f92-9f4f-7a46b4fef10d&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "first_instance|https://verhisetsky--svd.sudrf.ru/modules.php?case_id=580063699&case_uid=653c83f9-c01f-46a4-a1a3-828641f3f482&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
@@ -9769,75 +9811,75 @@
    },
    "first_instance|https://verhisetsky--svd.sudrf.ru/modules.php?case_id=595943163&case_uid=6b0d3077-0b23-4db7-861b-8248d95c39cd&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "run_deadline"
+    "reason": "http_504"
    },
    "first_instance|https://verhnepyshminsky--svd.sudrf.ru/modules.php?case_id=589432797&case_uid=4e14d01c-29c6-495b-b7b4-e84e7fa7282d&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "first_instance|https://verhnepyshminsky--svd.sudrf.ru/modules.php?case_id=599279490&case_uid=4ce600b7-7528-4fb0-b5e6-5593add09d46&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "first_instance|https://akademicheskiy--svd.sudrf.ru/modules.php?case_id=575366828&case_uid=e5944b8d-ef8f-4ab2-9f60-7859c5c7fdb9&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "first_instance|https://akademicheskiy--svd.sudrf.ru/modules.php?case_id=596217657&case_uid=77103156-5d8f-4710-ac0f-3973042dd24a&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "first_instance|https://alapaevsky--svd.sudrf.ru/modules.php?case_id=573374147&case_uid=09965ee3-ab8a-4aa5-96be-ed5ee6e88aac&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "first_instance|https://alapaevsky--svd.sudrf.ru/modules.php?case_id=574827082&case_uid=eb2d8554-f11b-4f9d-bfcb-e59f71302a16&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "first_instance|https://artemovsky--svd.sudrf.ru/modules.php?case_id=570675096&case_uid=803f891f-6268-41ce-8459-569acb6a189f&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "first_instance|https://artemovsky--svd.sudrf.ru/modules.php?case_id=594163324&case_uid=8b86b0eb-c9cc-46b8-b656-4d0e40b41dcd&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "first_instance|https://asbestovsky--svd.sudrf.ru/modules.php?case_id=573639440&case_uid=f96ea51f-36fe-4802-a54d-bb8462aec522&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "first_instance|https://asbestovsky--svd.sudrf.ru/modules.php?case_id=575457223&case_uid=a8e417bf-866a-4ace-bf07-76e19c3182a2&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "first_instance|https://asbestovsky--svd.sudrf.ru/modules.php?case_id=600004641&case_uid=1205ae3d-e68a-47d5-9564-ace54673f802&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "first_instance|https://beloyarsky--svd.sudrf.ru/modules.php?case_id=577274980&case_uid=da5b841b-c44b-46c0-8326-1a0774ee1150&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "first_instance|https://beloyarsky--svd.sudrf.ru/modules.php?case_id=596160728&case_uid=99d1b690-51dc-44b3-b5d3-c66b24a98cf7&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "first_instance|https://berezovsky--svd.sudrf.ru/modules.php?case_id=594725632&case_uid=3483bae3-38aa-4439-9df2-15068f85e50c&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "first_instance|https://berezovsky--svd.sudrf.ru/modules.php?case_id=598839847&case_uid=5495718f-90e7-481e-aed6-7b73195da8b6&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "run_deadline"
+    "reason": "watch_time_limit"
    },
    "first_instance|https://berezovsky--svd.sudrf.ru/modules.php?case_id=600610592&case_uid=a063e438-4894-48b6-95da-c80bf1ead4b1&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "run_deadline"
+    "reason": "watch_time_limit"
    },
    "first_instance|https://chkalovsky--svd.sudrf.ru/modules.php?case_id=568393941&case_uid=4fcaa134-c121-4402-a742-1c3e12bd24e2&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "run_deadline"
+    "reason": "watch_time_limit"
    },
    "first_instance|https://chkalovsky--svd.sudrf.ru/modules.php?case_id=572559284&case_uid=69b0807a-862d-49b2-b340-86210ca3310e&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
@@ -9845,11 +9887,11 @@
    },
    "first_instance|https://chkalovsky--svd.sudrf.ru/modules.php?case_id=584939933&case_uid=323f5099-284a-44af-8d09-26ceb6aae571&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "run_deadline"
+    "reason": "watch_time_limit"
    },
    "first_instance|https://chkalovsky--svd.sudrf.ru/modules.php?case_id=597244846&case_uid=903d81d0-d8b3-4df4-ae04-18418c8eb5a1&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "run_deadline"
+    "reason": "watch_time_limit"
    }
   }
  }
