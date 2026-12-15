@@ -9977,8 +9977,40 @@
     },
     "source_hash": "ca206ffaf7a873b22bb9b192337ef0c77c2e0967c068d21158cdf8f4a8b52db1",
     "created_at": "2026-12-15T01:54:45+00:00",
-    "runs": 0,
-    "status": "pending",
-    "executor": "github"
+    "runs": 1,
+    "status": "ready",
+    "executor": "local",
+    "retry_after": "2026-12-16T03:45:34+00:00",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "ca206ffaf7a873b22bb9b192337ef0c77c2e0967c068d21158cdf8f4a8b52db1",
+      "raw_chars": 24063,
+      "prepared_chars": 24063,
+      "source_url": "https://oblsud--ynao.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=12791812&case_uid=9cddd471-5b22-4fe2-bff8-34b3f077c05e&delo_id=5&new=5",
+      "court_domain": "oblsud--ynao.sudrf.ru",
+      "received_at": "2026-12-15T01:05:26+00:00",
+      "case_number": "33-3108/2026",
+      "stage": "appeal",
+      "judicial_uid": "",
+      "identity_check": "matched_header",
+      "status": "ready"
+    },
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 49152,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "refusal_rechecked": false,
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "fallback": false,
+    "cached": false,
+    "updated_at": "2026-12-15T03:45:34+00:00",
+    "summary": "Суд первой инстанции вышел за пределы заявленных исковых требований, взыскав с администрации выкупную стоимость в размере 5 439 413 руб. при заявленных 2 955 427 руб., что недопустимо без прямого указания в законе. Апелляционная инстанция признала заключение экспертизы достоверным и оснований для повторного исследования не имеющимися, однако исключила из решения сумму, превышающую заявленную истецом."
   }
 }
