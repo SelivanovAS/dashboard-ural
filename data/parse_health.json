@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-22T08:40:23+05:00",
+ "updated_at": "2026-12-22T12:03:18+05:00",
  "sources": {
   "appeal:oblsud--ynao.sudrf.ru": {
    "counts": [
@@ -364,25 +364,25 @@
   }
  },
  "last_run": {
-  "at": "2026-12-22T08:40:23",
+  "at": "2026-12-22T12:03:18",
   "alerts": [],
-  "requests_ok": 0,
-  "requests_failed": 0,
+  "requests_ok": 4,
+  "requests_failed": 2,
   "requests_retried": 0,
   "cards_breaker_skipped": 0,
   "cards_breaker_unrequested": 0,
   "cards_breaker_recovered": 0,
   "cards_blocked": 0,
-  "cards_read": 0,
+  "cards_read": 2,
   "cards_planned": 9,
-  "cards_read_today": 393,
+  "cards_read_today": 395,
   "cards_planned_today": 400,
-  "daily_attempts": 4,
+  "daily_attempts": 5,
   "instances": {
    "first_instance": {
-    "read": 0,
+    "read": 2,
     "planned": 6,
-    "read_today": 340,
+    "read_today": 342,
     "planned_today": 346
    },
    "appeal": {
@@ -398,9 +398,30 @@
     "planned_today": 40
    }
   },
-  "latency": {},
-  "failure_latency": {},
-  "fail_kinds": {},
+  "latency": {
+   "n": 4,
+   "p50": 10.1,
+   "p90": 18.7,
+   "max": 18.7
+  },
+  "failure_latency": {
+   "degraded_card": {
+    "n": 2,
+    "p50": 10.1,
+    "p90": 18.7,
+    "max": 18.7
+   },
+   "http_504": {
+    "n": 2,
+    "p50": 30.1,
+    "p90": 60.1,
+    "max": 60.1
+   }
+  },
+  "fail_kinds": {
+   "http_504": 2,
+   "degraded_card": 2
+  },
   "breaker": {
    "mode": "time",
    "opened_hosts": 0,
@@ -419,9 +440,9 @@
   "courts_with_unrequested": 0,
   "courts_outage": 0,
   "cards_unreachable": 0,
-  "cards_unread_other": 9,
-  "run_deadline_seconds": 3300.0,
-  "run_deadline_reached": true
+  "cards_unread_other": 7,
+  "run_deadline_seconds": 1500.0,
+  "run_deadline_reached": false
  },
  "act_publication_watch": {
   "date": "2026-12-22",
@@ -961,8 +982,8 @@
   "waiting": 380,
   "due": 6,
   "planned": 3,
-  "read": 0,
-  "unread": 3,
+  "read": 2,
+  "unread": 1,
   "published": 0,
   "backfilled": 0,
   "unplanned": 30,
@@ -4004,7 +4025,7 @@
     "key": "noyabrsky--ynao.sudrf.ru|1540005|1|2-2357/2026|2026-12-14",
     "number": "2-2357/2026",
     "next_check_at": "2026-12-22",
-    "reason": "retry_cooldown"
+    "reason": "checked"
    },
    {
     "key": "chkalovsky--svd.sudrf.ru|1540005|1|2-4295/2026|2026-12-04",
@@ -4070,7 +4091,7 @@
     "key": "novourengoysky--ynao.sudrf.ru|1540005|1|2-3660/2026|2026-12-17",
     "number": "2-3660/2026",
     "next_check_at": "2026-12-22",
-    "reason": "retry_cooldown"
+    "reason": "checked"
    },
    {
     "key": "salehardsky--ynao.sudrf.ru|1540005|1|2-2171/2026|2026-12-17",
@@ -9001,10 +9022,10 @@
  "parsing_backlog": {
   "date": "2026-12-22",
   "region": "sverdlovsk_yanao",
-  "cards_unread": 9,
+  "cards_unread": 7,
   "fi_without_card": 56,
   "candidates_pending": 1,
-  "acts_unread": 4,
+  "acts_unread": 2,
   "writs_unread": 0,
   "writs_need_review": 55
  },
@@ -9012,7 +9033,7 @@
   "date": "2026-12-22",
   "region": "sverdlovsk_yanao",
   "planned": 4,
-  "read": 0,
+  "read": 2,
   "items": [
    {
     "key": "cassation|https://7kas.sudrf.ru/modules.php?case_id=17989281&case_uid=3709e5ff-fb94-4c6b-8604-c8f346cc1330&delo_id=2800001&name=sud_delo&name_op=case&new=2800001&srv_num=1",
@@ -9028,7 +9049,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "retry_cooldown"
+    "reason": "checked"
    },
    {
     "key": "first_instance|https://noyabrsky--ynao.sudrf.ru/modules.php?case_id=137437314&case_uid=b55ba618-9e64-4516-b70e-bd8d9a0aaf31&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -9036,7 +9057,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "retry_cooldown"
+    "reason": "checked"
    },
    {
     "key": "first_instance|https://serovsky--svd.sudrf.ru/modules.php?case_id=578440220&case_uid=41255ab0-e515-4ff0-9902-8d65a223da81&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -9058,10 +9079,10 @@
    },
    "first_instance": {
     "planned": 3,
-    "read": 0
+    "read": 2
    }
   },
-  "unread": 4
+  "unread": 2
  },
  "technical_card_day": {
   "date": "2026-12-22",
@@ -9394,11 +9415,11 @@
    },
    "first_instance|https://novourengoysky--ynao.sudrf.ru/modules.php?case_id=137981771&case_uid=4f0fbb9d-1787-48f7-8538-390638c1a471&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "retry_cooldown"
+    "reason": "checked"
    },
    "first_instance|https://noyabrsky--ynao.sudrf.ru/modules.php?case_id=137437314&case_uid=b55ba618-9e64-4516-b70e-bd8d9a0aaf31&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "retry_cooldown"
+    "reason": "checked"
    }
   }
  }
