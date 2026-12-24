@@ -11122,8 +11122,40 @@
     },
     "source_hash": "490be1e21d21842edb1723b9792917bc13f2443054242b59a6890d9a213477e4",
     "created_at": "2026-12-24T01:54:52+00:00",
-    "runs": 0,
-    "status": "pending",
-    "executor": "github"
+    "runs": 1,
+    "status": "http_404",
+    "executor": "github",
+    "retry_after": "2026-12-25T03:48:07+00:00",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "490be1e21d21842edb1723b9792917bc13f2443054242b59a6890d9a213477e4",
+      "raw_chars": 32231,
+      "prepared_chars": 32231,
+      "source_url": "https://kirovsky--svd.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=594120758&case_uid=ce08553b-fc8e-49f8-8ec2-f28b5cf2ab0d&delo_id=1540005&new=0",
+      "court_domain": "kirovsky--svd.sudrf.ru",
+      "received_at": "2026-12-24T01:49:07+00:00",
+      "case_number": "2-5141/2026",
+      "stage": "first_instance",
+      "judicial_uid": "66RS0003-01-2026-004153-56",
+      "identity_check": "matched_uid",
+      "status": "ready"
+    },
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "http_404",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 64075,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      },
+      {
+        "provider": "gigachat",
+        "status": "missing_key"
+      }
+    ],
+    "refusal_rechecked": false,
+    "updated_at": "2026-12-24T03:48:07+00:00"
   }
 }
