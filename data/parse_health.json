@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-29T08:40:36+05:00",
+ "updated_at": "2026-12-29T12:02:18+05:00",
  "sources": {
   "appeal:oblsud--ynao.sudrf.ru": {
    "counts": [
@@ -364,20 +364,20 @@
   }
  },
  "last_run": {
-  "at": "2026-12-29T08:40:36",
+  "at": "2026-12-29T12:02:18",
   "alerts": [],
-  "requests_ok": 0,
+  "requests_ok": 5,
   "requests_failed": 0,
   "requests_retried": 0,
   "cards_breaker_skipped": 0,
   "cards_breaker_unrequested": 0,
   "cards_breaker_recovered": 0,
   "cards_blocked": 0,
-  "cards_read": 0,
+  "cards_read": 2,
   "cards_planned": 7,
   "cards_read_today": 384,
   "cards_planned_today": 389,
-  "daily_attempts": 4,
+  "daily_attempts": 5,
   "instances": {
    "first_instance": {
     "read": 0,
@@ -392,15 +392,36 @@
     "planned_today": 16
    },
    "cassation": {
-    "read": 0,
+    "read": 2,
     "planned": 3,
     "read_today": 34,
     "planned_today": 35
    }
   },
-  "latency": {},
-  "failure_latency": {},
-  "fail_kinds": {},
+  "latency": {
+   "n": 5,
+   "p50": 15.7,
+   "p90": 22.2,
+   "max": 22.2
+  },
+  "failure_latency": {
+   "degraded_card": {
+    "n": 2,
+    "p50": 18.2,
+    "p90": 22.2,
+    "max": 22.2
+   },
+   "identity_mismatch": {
+    "n": 1,
+    "p50": 15.7,
+    "p90": 15.7,
+    "max": 15.7
+   }
+  },
+  "fail_kinds": {
+   "identity_mismatch": 1,
+   "degraded_card": 2
+  },
   "breaker": {
    "mode": "time",
    "opened_hosts": 0,
@@ -419,9 +440,9 @@
   "courts_with_unrequested": 0,
   "courts_outage": 0,
   "cards_unreachable": 0,
-  "cards_unread_other": 7,
-  "run_deadline_seconds": 3300.0,
-  "run_deadline_reached": true
+  "cards_unread_other": 5,
+  "run_deadline_seconds": 1500.0,
+  "run_deadline_reached": false
  },
  "act_publication_watch": {
   "date": "2026-12-29",
@@ -8048,9 +8069,9 @@
  "discovery_queue": {
   "date": "2026-12-29",
   "region": "sverdlovsk_yanao",
-  "pending": 1,
-  "due": 1,
-  "accepted": 53,
+  "pending": 0,
+  "due": 0,
+  "accepted": 54,
   "rejected": 9,
   "needs_review": 2,
   "missing_link": 0,
@@ -8746,14 +8767,14 @@
     "srv_num": 1,
     "source_srv_num": 1,
     "number": "8Г-22219/2026",
-    "status": "pending",
-    "reason": "admission_not_committed",
+    "status": "accepted",
+    "reason": "linked",
     "blocked_by": "",
     "missing_link": false,
-    "attempt_count": 1,
+    "attempt_count": 2,
     "attempt_day": "2026-12-29",
-    "last_attempt_at": "2026-12-29T07:06:09+05:00",
-    "next_attempt_at": "2026-12-29T07:36:09+05:00"
+    "last_attempt_at": "2026-12-29T12:00:40+05:00",
+    "next_attempt_at": "2026-12-29T12:30:40+05:00"
    },
    {
     "key": "[\"sverdlovsk_yanao\",\"cassation\",\"7kas.sudrf.ru\",2800001,1,\"8Г-22222/2026\",\"f0976fb9-03f5-4974-b936-bf7d8f3576e1\"]",
@@ -9134,9 +9155,9 @@
  "parsing_backlog": {
   "date": "2026-12-29",
   "region": "sverdlovsk_yanao",
-  "cards_unread": 7,
+  "cards_unread": 5,
   "fi_without_card": 48,
-  "candidates_pending": 1,
+  "candidates_pending": 0,
   "acts_unread": 1,
   "writs_unread": 0,
   "writs_need_review": 60
